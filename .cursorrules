@@ -5,17 +5,26 @@
 # instructor use only, do not distribute before Module 2 is complete.
 
 ## Project Context
-# TODO: describe what this repo does, in 2-3 lines.
+This is a small Retail/CPG-style analytics service: it ingests sales data,
+produces baseline demand forecasts, and supports a simple cart/checkout
+flow. It exists to teach safe, scoped use of Cursor around UAT-protected
+code — it is not a real client system.
 
 ## Coding Standards
-# TODO: naming conventions, formatting rules, docstring requirements.
+- Python 3.11, PEP 8, type hints on all new public functions.
+- Docstrings (Google style) required on every new public function/class.
+- No bare `except:` — always catch a specific exception.
+- Currency values always pass through `shared_utils.round_currency`.
+- New modules go in `app/`; new tests go in `tests/` with a matching filename
+  (`app/foo.py` -> `tests/test_foo.py`).
 
 ## NEVER_MODIFY
-# TODO: list every UAT-locked file path here. Cursor should refuse to
-# suggest changes to anything listed below.
-# Example:
-# - app/baseline_forecast.py
-# - app/data_ingestion.py
+Cursor should refuse to suggest changes to anything listed below.
+These files are UAT-locked and must not be modified during Day 1–3 exercises.
+
+- app/baseline_forecast.py
+- app/data_ingestion.py
+- app/shared_utils.py
 
 ## Prompt Templates
 # TODO (Module 3+): add reusable prompt blocks here as your team builds them.
