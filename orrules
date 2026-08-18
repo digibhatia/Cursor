@@ -1,0 +1,38 @@
+[1mdiff --git a/.cursorrules b/.cursorrules[m
+[1mindex e456717..38f598f 100644[m
+[1m--- a/.cursorrules[m
+[1m+++ b/.cursorrules[m
+[36m@@ -5,17 +5,26 @@[m
+ # instructor use only, do not distribute before Module 2 is complete.[m
+ [m
+ ## Project Context[m
+[31m-# TODO: describe what this repo does, in 2-3 lines.[m
+[32m+[m[32mThis is a small Retail/CPG-style analytics service: it ingests sales data,[m
+[32m+[m[32mproduces baseline demand forecasts, and supports a simple cart/checkout[m
+[32m+[m[32mflow. It exists to teach safe, scoped use of Cursor around UAT-protected[m
+[32m+[m[32mcode — it is not a real client system.[m
+ [m
+ ## Coding Standards[m
+[31m-# TODO: naming conventions, formatting rules, docstring requirements.[m
+[32m+[m[32m- Python 3.11, PEP 8, type hints on all new public functions.[m
+[32m+[m[32m- Docstrings (Google style) required on every new public function/class.[m
+[32m+[m[32m- No bare `except:` — always catch a specific exception.[m
+[32m+[m[32m- Currency values always pass through `shared_utils.round_currency`.[m
+[32m+[m[32m- New modules go in `app/`; new tests go in `tests/` with a matching filename[m
+[32m+[m[32m  (`app/foo.py` -> `tests/test_foo.py`).[m
+ [m
+ ## NEVER_MODIFY[m
+[31m-# TODO: list every UAT-locked file path here. Cursor should refuse to[m
+[31m-# suggest changes to anything listed below.[m
+[31m-# Example:[m
+[31m-# - app/baseline_forecast.py[m
+[31m-# - app/data_ingestion.py[m
+[32m+[m[32mCursor should refuse to suggest changes to anything listed below.[m
+[32m+[m[32mThese files are UAT-locked and must not be modified during Day 1–3 exercises.[m
+[32m+[m
+[32m+[m[32m- app/baseline_forecast.py[m
+[32m+[m[32m- app/data_ingestion.py[m
+[32m+[m[32m- app/shared_utils.py[m
+ [m
+ ## Prompt Templates[m
+ # TODO (Module 3+): add reusable prompt blocks here as your team builds them.[m
